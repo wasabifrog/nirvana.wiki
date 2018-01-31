@@ -1,8 +1,8 @@
-- 读书心得
-- 健身／锻炼／体检记录
-- 吾日N省吾身
-- 面试／刷题
-- 英语再提高
-- 分享一些人生的经验
-- 钢琴练习进度追踪
-- 旅行／摄影
+- [读书心得](https://github.com/wasabifrog/nirvana/wiki/%E8%AF%BB%E4%B9%A6%E5%BF%83%E5%BE%97)
+- [健身／锻炼／体检记录](https://github.com/wasabifrog/nirvana/wiki/%E5%81%A5%E8%BA%AB%EF%BC%8F%E9%94%BB%E7%82%BC%EF%BC%8F%E4%BD%93%E6%A3%80%E8%AE%B0%E5%BD%95)
+- [吾日N省吾身](https://github.com/wasabifrog/nirvana/wiki/%E5%90%BE%E6%97%A5N%E7%9C%81%E5%90%BE%E8%BA%AB)
+- [面试／刷题](https://github.com/wasabifrog/nirvana/wiki/%E9%9D%A2%E8%AF%95%EF%BC%8F%E5%88%B7%E9%A2%98)
+- [英语再提高](https://github.com/wasabifrog/nirvana/wiki/%E8%8B%B1%E8%AF%AD%E5%86%8D%E6%8F%90%E9%AB%98)
+- [分享一些人生的经验](https://github.com/wasabifrog/nirvana/wiki/%E5%88%86%E4%BA%AB%E4%B8%80%E4%BA%9B%E4%BA%BA%E7%94%9F%E7%9A%84%E7%BB%8F%E9%AA%8C)
+- [钢琴练习进度追踪](https://github.com/wasabifrog/nirvana/wiki/%E9%92%A2%E7%90%B4%E7%BB%83%E4%B9%A0)
+- [旅行／摄影](https://github.com/wasabifrog/nirvana/wiki/%E6%97%85%E8%A1%8C-%E6%91%84%E5%BD%B1)
