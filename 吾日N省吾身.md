@@ -32,7 +32,9 @@
 每天晚上睡觉前一个小时，也就是晚上10点左右。
 
 # 归档
-* [2018年2月](https://github.com/wasabifrog/nirvana/wiki/%E5%90%BE%E6%97%A5N%E7%9C%81%E5%90%BE%E8%BA%AB:-2018%E5%B9%B42%E6%9C%88)
+## 2018年
+### 2月
+|[1日](https://github.com/wasabifrog/nirvana/wiki/%E5%90%BE%E6%97%A5N%E7%9C%81%E5%90%BE%E8%BA%AB:-2018%E5%B9%B42%E6%9C%881%E6%97%A5)|
 * 2018年3月
 * 2018年4月
 * 2018年5月
