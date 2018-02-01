@@ -34,6 +34,6 @@
 # 归档
 ## 2018年
 ### 2月
-|[1日](https://github.com/wasabifrog/nirvana/wiki/%E5%90%BE%E6%97%A5N%E7%9C%81%E5%90%BE%E8%BA%AB:-2018%E5%B9%B42%E6%9C%881%E6%97%A5)|
+|[1日](https://github.com/wasabifrog/nirvana/wiki/%E5%90%BE%E6%97%A5N%E7%9C%81%E5%90%BE%E8%BA%AB%EF%BC%9A2018%E5%B9%B42%E6%9C%881%E6%97%A5)|[2日](https://github.com/wasabifrog/nirvana/wiki/%E5%90%BE%E6%97%A5N%E7%9C%81%E5%90%BE%E8%BA%AB%EF%BC%9A2018%E5%B9%B42%E6%9C%882%E6%97%A5)
 ### 3月
 ### 4月
